@@ -1,0 +1,28 @@
+title: Keyrise
+# Said once here, used by every page and the footer as {{ site.support_email }}.
+support_email: keyrise.app@gmail.com
+# The privacy policy's version: the date under its heading. A new version is a
+# new date here and the words for it below; the old one is archived first
+# (README.md, "Changing a document").
+privacy_version: "2026-12-17"
+privacy_version_date:
+  uk: 17 грудня 2026 року
+  en: 17 December 2026
+# The terms of use's version, the same way.
+terms_version: "2026-12-17"
+terms_version_date:
+  uk: 17 грудня 2026 року
+  en: 17 December 2026
+# Links between pages are relative, so the site works at any address:
+# <owner>.github.io/<repo>/ now, our own domain later.
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
