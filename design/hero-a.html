@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Keyrise — герой A: «План на папері»</title>
+  <!-- A mock-up only: ?theme=dark or ?theme=light shows a theme whatever the system's is. -->
+  <script>(function (t) { if (t) document.documentElement.dataset.theme = t; })(new URLSearchParams(location.search).get('theme'));</script>
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+<section class="hero-a">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#">
+        <svg viewBox="0 0 1024 1024" aria-hidden="true">
+          <defs><linearGradient id="mark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5270E8"/><stop offset="1" stop-color="#3649C9"/></linearGradient></defs>
+          <rect width="1024" height="1024" fill="url(#mark)"/>
+          <path d="M235 770 800 255" fill="none" stroke="#C9D4FF" stroke-width="26" stroke-dasharray="52 56"/>
+          <path d="M220 800H360V640H500V470H640V300H790" fill="none" stroke="#fff" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="790" cy="300" r="52" fill="#FFBE4A"/>
+        </svg>
+        Keyrise
+      </a>
+      <nav aria-label="Розділи">
+        <a href="#structure">Як влаштовано</a>
+        <a href="#assistants">Асистенти</a>
+        <a href="#widgets">Віджети</a>
+        <a href="#faq">Питання</a>
+      </nav>
+      <details class="lang">
+        <summary aria-label="Мова">Українська</summary>
+      </details>
+    </div>
+  </header>
+
+  <div class="wrap hero-a__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">OKR для життя</p>
+      <h1>Плануйте життя, як квартал на роботі</h1>
+      <p class="lead">Keyrise розкладає річну ціль на квартальні Objectives і вимірювані Key Results. Кожен чекін рухає графік, і ви бачите, чи встигаєте за планом.</p>
+      <div class="status">
+        <span class="status__pill">Скоро в App Store</span>
+        <span class="status__note">Зараз триває закрите тестування. Для iPhone.</span>
+      </div>
+      <a class="more" href="#structure">Як це влаштовано</a>
+    </div>
+
+    <figure class="burn">
+      <div class="burn__plot">
+      <svg class="draw" viewBox="0 0 640 480" role="img" aria-label="Графік «план і факт»: зараз 172 км, ціль 300 км, за планом на сьогодні 163 км.">
+        <path class="c-grid" d="M44 420H616M44 298.7H616M44 177.3H616M44 56H616"/>
+        <path class="c-fill" d="M44 420H75.8V395.7H113.9V376.3H152.0V347.2H190.2V330.2H228.3V301.1H266.4V276.8H304.6V247.7H336.4V225.9H361.8V211.3V420Z"/>
+        <path class="c-ideal" d="M44 420 616 56"/>
+        <path class="c-today" d="M361.8 56V420"/>
+        <path class="c-fact" d="M44 420H75.8V395.7H113.9V376.3H152.0V347.2H190.2V330.2H228.3V301.1H266.4V276.8H304.6V247.7H336.4V225.9H361.8V211.3"/>
+        <circle cx="616" cy="56" r="6" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <circle class="c-dot" cx="361.8" cy="211.3" r="11"/>
+      </svg>
+      <div class="burn__card">
+        <small>Пробігти 300 км за квартал</small>
+        <strong>172 з 300 км</strong>
+        <span class="badge ok">За планом</span>
+      </div>
+      <span class="burn__label target">Ціль: 300 км</span>
+      <span class="burn__label start">1 січ</span>
+      <span class="burn__label today">Сьогодні</span>
+      <span class="burn__label end">31 бер</span>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span class="plan"><i></i>План</span>
+        <span class="fact"><i></i>Факт</span>
+        <span class="today"><i></i>Сьогодні</span>
+      </div>
+    </figure>
+  </div>
+</section>
+
+</body>
+</html>

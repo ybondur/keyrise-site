@@ -44,3 +44,26 @@ The pages describe the app and the server as they are. Before each release of ei
 | No sign-up in the app: we open accounts | terms 5; support | `REGISTRATION_MODE` (`closed`), `LoginScreen` has no sign-up. When registration opens, both change, and the app should record which versions a person accepted |
 | The server is Hetzner, in the EU; the only other recipients are Gmail, Apple and GitHub | policy 6 | the host; `support_email` |
 | Button and screen names (Профіль → Акаунт → Видалити акаунт, Підключені асистенти, Розірвати, Відкликати ключ, Вийти на всіх пристроях, Журнал дій, Не надіслано, the statuses) | policy, terms, support | `keyrise-mobile-app/src/libs/localization/uk.ts`, `ios/Shared/Words.swift` |
+
+## The landing page (being made, not on the site yet)
+
+A page that says what Keyrise is, to become the site's home page in each of the app's nine languages. It collects nothing: no form, no analytics, no cookies, no request to anybody else's server (the one web font is in `assets/fonts`).
+
+- **The words** are in `_data/landing/<language>.yml`, one file a language with the same keys; `uk.yml` is the one the others are written from, and `ruby tools/check_landing.rb` names a key that is missing, extra or empty. Ukrainian and English are written; the other seven are not yet. The words for things are the app's own (keyrise `keyrise-mobile-app/src/libs/localization`, `GLOSSARY.md`).
+- **The design** is in [`design`](design/README.md): mock-ups to open in a browser, excluded from the site.
+- **The heading font** is Fixel Display by MacPaw, under the SIL Open Font License (`assets/fonts/OFL.txt`).
+
+What the landing page says, to be checked before a release like the table above:
+
+| The page says | In keyrise |
+| --- | --- |
+| "Coming soon to the App Store", closed testing, no sign-up; no date and no price anywhere | `REGISTRATION_MODE` (`closed`); TestFlight only. When the app is on the App Store, the label becomes the button |
+| Five types of Key Result, in the app's words | `krKind`, `krKindHint` in `keyrise-mobile-app/src/libs/localization/uk.ts` |
+| Three statuses; Keyrise shows the pace that catching up takes; the server does the arithmetic | `health` in `uk.ts`; `keyrise-BE/src/progress` |
+| A quarter is closed with a final score, unfinished KRs are carried over | `quarters` in `uk.ts`; `keyrise-mobile-app/src/features/quarters` |
+| An assistant logs check-ins, runs the weekly review, proposes a plan that takes effect only after approval; never sees email, name or password; the activity log; disconnecting | `keyrise-BE/src/agent/tools/*.ts`, `keyrise-BE/src/proposal` (the rows above) |
+| Claude, ChatGPT and other assistants that work with MCP; access keys for Claude Code and scripts | the support page says the same |
+| Three widgets, Home Screen and Lock Screen, "+1" without opening the app; iOS 17 | `keyrise-mobile-app/ios/KeyriseWidget` |
+| iPhone with iOS 16.4 or later; no Android or web version | `IPHONEOS_DEPLOYMENT_TARGET` in `ios/Keyrise.xcodeproj` |
+| No advertising or analytics SDKs; a server in the EU; deleted at once, from backups within 16 days; works offline | the rows above |
+| Nine languages | `LANGUAGES` in `keyrise-mobile-app/src/libs/localization/languages.ts` |

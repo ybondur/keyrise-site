@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Keyrise — герой B: «Екран застосунку»</title>
+  <!-- A mock-up only: ?theme=dark or ?theme=light shows a theme whatever the system's is. -->
+  <script>(function (t) { if (t) document.documentElement.dataset.theme = t; })(new URLSearchParams(location.search).get('theme'));</script>
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+<section class="hero-b">
+  <!-- The icon's stairs and its dashed plan, large and faint. -->
+  <svg class="hero-b__stairs" viewBox="180 220 660 620" aria-hidden="true">
+    <path d="M235 770 800 255" fill="none" stroke="#fff" stroke-width="14" stroke-dasharray="40 44"/>
+    <path d="M220 800H360V640H500V470H640V300H790" fill="none" stroke="#fff" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#">
+        <svg viewBox="0 0 1024 1024" aria-hidden="true">
+          <rect width="1024" height="1024" fill="#fff"/>
+          <path d="M235 770 800 255" fill="none" stroke="#93A8F4" stroke-width="26" stroke-dasharray="52 56"/>
+          <path d="M220 800H360V640H500V470H640V300H790" fill="none" stroke="#3B5BDB" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="790" cy="300" r="52" fill="#FFBE4A"/>
+        </svg>
+        Keyrise
+      </a>
+      <nav aria-label="Розділи">
+        <a href="#structure">Як влаштовано</a>
+        <a href="#assistants">Асистенти</a>
+        <a href="#widgets">Віджети</a>
+        <a href="#faq">Питання</a>
+      </nav>
+      <details class="lang">
+        <summary aria-label="Мова">Українська</summary>
+      </details>
+    </div>
+  </header>
+
+  <div class="wrap hero-b__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">OKR для життя</p>
+      <h1>Плануйте життя, як квартал на роботі</h1>
+      <p class="lead">Keyrise розкладає річну ціль на квартальні Objectives і вимірювані Key Results. Кожен чекін рухає графік, і ви бачите, чи встигаєте за планом.</p>
+      <div class="status">
+        <span class="status__pill">Скоро в App Store</span>
+        <span class="status__note">Зараз триває закрите тестування. Для iPhone.</span>
+      </div>
+      <a class="more" href="#structure">Як це влаштовано</a>
+    </div>
+
+    <div class="hero-b__phone">
+      <div class="widget small hero-b__widget" aria-hidden="true">
+        <div class="ring" style="--p:58">
+          <svg viewBox="0 0 100 100"><circle class="t" cx="50" cy="50" r="40"/><circle class="p" cx="50" cy="50" r="40"/></svg>
+          <b>58&nbsp;%</b>
+        </div>
+        <div class="dots"><span class="ok">6</span><span class="risk">2</span><span class="off">1</span></div>
+      </div>
+
+      <div class="phone" role="img" aria-label="Вкладка «Квартал» у застосунку Keyrise">
+        <div class="phone__screen" aria-hidden="true">
+          <div class="phone__head"><b>Квартал</b><span>Минуло 54&nbsp;% кварталу</span></div>
+          <div class="app-card">
+            <div class="app-row big"><b>58&nbsp;%</b><span class="badge ok" style="flex:none">За планом</span></div>
+            <span class="bar tall ok" style="--p:58;--e:54"></span>
+            <span class="app-caption">За планом на сьогодні — 54&nbsp;%</span>
+            <div class="app-counts">
+              <div><b style="color:var(--ok)">6</b><span>За планом</span></div>
+              <div><b style="color:var(--risk)">2</b><span>Під ризиком</span></div>
+              <div><b style="color:var(--off)">1</b><span>Відстає</span></div>
+            </div>
+          </div>
+          <div class="app-card">
+            <b>Сфери</b>
+            <div class="app-area">
+              <div class="app-row"><i class="app-mark" style="--c:var(--area-green)"></i><span>Здоровʼя</span><em>64&nbsp;%</em></div>
+              <span class="bar ok" style="--p:64;--e:54"></span>
+              <div class="app-objective">Вийти на 25 км на тиждень <span class="badge ok">За планом</span></div>
+            </div>
+            <div class="app-area">
+              <div class="app-row"><i class="app-mark" style="--c:var(--area-blue)"></i><span>Робота</span><em>57&nbsp;%</em></div>
+              <span class="bar ok" style="--p:57;--e:54"></span>
+            </div>
+            <div class="app-area">
+              <div class="app-row"><i class="app-mark" style="--c:var(--area-purple)"></i><span>Навчання</span><em>38&nbsp;%</em></div>
+              <span class="bar risk" style="--p:38;--e:54"></span>
+            </div>
+          </div>
+          <div class="app-tabs"><span class="on">Квартал</span><span>Цілі</span><span>OKR</span><span>Стрічка</span><span>Профіль</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
