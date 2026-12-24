@@ -70,10 +70,12 @@ burnup:
   statuses:
     on_track:
       name: On track
-      text: You are level with the plan or ahead of it.
+      text: You are close to the plan or ahead of it.
     at_risk:
       name: At risk
-      text: You are behind, but can still catch up. Keyrise shows the pace that takes.
+      text: >-
+        You are behind, but can still catch up.
+        For cumulative and gauge KRs, Keyrise shows the pace that takes.
     off_track:
       name: Off track
       text: You are far behind. Time to pick up the pace or to change the plan.
@@ -120,7 +122,7 @@ rhythm:
   phone:
     title: Quarter
     elapsed: 54% of the quarter has passed
-    expected: Expected by today — 54%
+    expected: "Planned by today: 54%"
     areas: Areas
     attention: Needs attention
     area_names: [Health, Work, Learning]
@@ -142,7 +144,9 @@ assistants:
     - title: Proposes a plan
       text: >-
         It helps split an annual goal into quarters and Key Results.
-        A plan takes effect only after you approve it in the app.
+        The plan stays a draft until you approve it in the app or ask the assistant to.
+    - title: Keeps your goals
+      text: When you ask, it creates and changes areas, goals, Objectives and Key Results.
   guard: >-
     The assistant never sees your email, name or password. Everything it did
     is in the activity log, and you can disconnect it at any time.
@@ -159,14 +163,16 @@ widgets:
   title: Your goals in plain sight
   lead: >-
     Three widgets for the Home Screen and the Lock Screen.
-    A check-in takes one tap, without opening the app.
+    On the Home Screen, a “+1” takes one tap, without opening the app.
   items:
     quarter:
       name: Quarter
       text: The quarter's ring against the plan, and the Key Results by status.
     key_result:
       name: Key Result
-      text: "One KR of your choice: its value, its status, this week, and a “+1” button."
+      text: >-
+        One KR of your choice: its value, its status and this week.
+        Cumulative KRs and habits get a “+1” button.
     attention:
       name: Needs attention
       text: The Key Results that are off track, at risk or have had no check-ins for a while.
@@ -220,7 +226,9 @@ faq:
         Key Results are 2–4 numbers that show you have achieved it.
         Keyrise works out the rest.
     - q: Do I have to connect an AI assistant?
-      a: No. You can log check-ins by hand in the app, or with the “+1” button on a widget.
+      a: >-
+        No. You can log check-ins by hand in the app and, for cumulative KRs and habits,
+        with the “+1” button on the Key Result widget on the Home Screen.
     - q: Which assistants work with it?
       a: >-
         Those that can connect MCP servers: Claude, ChatGPT and others.

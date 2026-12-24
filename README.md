@@ -49,7 +49,7 @@ The pages describe the app and the server as they are. Before each release of ei
 
 A page that says what Keyrise is, to become the site's home page in each of the app's nine languages. It collects nothing: no form, no analytics, no cookies, no request to anybody else's server (the one web font is in `assets/fonts`).
 
-- **The words** are in `_data/landing/<language>.yml`, one file a language with the same keys; `uk.yml` is the one the others are written from, and `ruby tools/check_landing.rb` names a key that is missing, extra or empty. Ukrainian and English are written; the other seven are not yet. The words for things are the app's own (keyrise `keyrise-mobile-app/src/libs/localization`, `GLOSSARY.md`).
+- **The words** are in `_data/landing/<language>.yml`, one file a language with the same keys; `uk.yml` is the one the others are written from, and `ruby tools/check_landing.rb` names a key that is missing, extra, repeated or empty, a number that differs from the Ukrainian, and a text left in Ukrainian. Ukrainian and English are written; the other seven are not yet. The words for things are the app's own (keyrise `keyrise-mobile-app/src/libs/localization`, `GLOSSARY.md`).
 - **The design** is in [`design`](design/README.md): mock-ups to open in a browser, excluded from the site.
 - **The heading font** is Fixel Display by MacPaw, under the SIL Open Font License (`assets/fonts/OFL.txt`).
 
@@ -59,11 +59,11 @@ What the landing page says, to be checked before a release like the table above:
 | --- | --- |
 | "Coming soon to the App Store", closed testing, no sign-up; no date and no price anywhere | `REGISTRATION_MODE` (`closed`); TestFlight only. When the app is on the App Store, the label becomes the button |
 | Five types of Key Result, in the app's words | `krKind`, `krKindHint` in `keyrise-mobile-app/src/libs/localization/uk.ts` |
-| Three statuses; Keyrise shows the pace that catching up takes; the server does the arithmetic | `health` in `uk.ts`; `keyrise-BE/src/progress` |
+| Three statuses, "on track" from close to the plan (85% of what is expected); the pace that catching up takes, for cumulative and gauge KRs; the server does the arithmetic | `health` in `uk.ts`; `thresholds.ts` and `requiredPerWeek` in `keyrise-BE/src/progress` |
 | A quarter is closed with a final score, unfinished KRs are carried over | `quarters` in `uk.ts`; `keyrise-mobile-app/src/features/quarters` |
-| An assistant logs check-ins, runs the weekly review, proposes a plan that takes effect only after approval; never sees email, name or password; the activity log; disconnecting | `keyrise-BE/src/agent/tools/*.ts`, `keyrise-BE/src/proposal` (the rows above) |
+| An assistant logs check-ins and runs the weekly review; proposes a plan that stays a draft until it is approved in the app or, when asked to, by the assistant; creates and changes areas, goals, Objectives and Key Results when asked; never sees email, name or password; the activity log; disconnecting | `keyrise-BE/src/agent/tools/*.ts` (`approve_proposal`, `create_*`, `update_*`), `agent/instructions.ts`, `keyrise-BE/src/proposal` |
 | Claude, ChatGPT and other assistants that work with MCP; access keys for Claude Code and scripts | the support page says the same |
-| Three widgets, Home Screen and Lock Screen, "+1" without opening the app; iOS 17 | `keyrise-mobile-app/ios/KeyriseWidget` |
+| Three widgets, Home Screen and Lock Screen; "+1" without opening the app, on the Home Screen's Key Result widget only, for a cumulative KR or a habit the person chose; iOS 17 | `keyrise-mobile-app/ios/KeyriseWidget`; `PlusOnes.offered` in `ios/Shared/PlusOne.swift` |
 | iPhone with iOS 16.4 or later; no Android or web version | `IPHONEOS_DEPLOYMENT_TARGET` in `ios/Keyrise.xcodeproj` |
 | No advertising or analytics SDKs; a server in the EU; deleted at once, from backups within 16 days; works offline | the rows above |
 | Nine languages | `LANGUAGES` in `keyrise-mobile-app/src/libs/localization/languages.ts` |
