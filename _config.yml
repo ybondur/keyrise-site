@@ -21,6 +21,9 @@ kramdown:
   hard_wrap: false
 exclude:
   - README.md
+  # The landing page's mock-ups and the check of its words: not part of the site.
+  - design
+  - tools
 defaults:
   - scope:
       path: ""

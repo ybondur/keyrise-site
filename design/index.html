@@ -1,0 +1,413 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Keyrise — OKR для життя (макет)</title>
+  <!-- A mock-up only: ?theme=dark or ?theme=light shows a theme whatever the system's is. -->
+  <script>(function (t) { if (t) document.documentElement.dataset.theme = t; })(new URLSearchParams(location.search).get('theme'));</script>
+  <link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+<section class="hero-a">
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#">
+        <svg viewBox="0 0 1024 1024" aria-hidden="true">
+          <defs><linearGradient id="mark" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5270E8"/><stop offset="1" stop-color="#3649C9"/></linearGradient></defs>
+          <rect width="1024" height="1024" fill="url(#mark)"/>
+          <path d="M235 770 800 255" fill="none" stroke="#C9D4FF" stroke-width="26" stroke-dasharray="52 56"/>
+          <path d="M220 800H360V640H500V470H640V300H790" fill="none" stroke="#fff" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="790" cy="300" r="52" fill="#FFBE4A"/>
+        </svg>
+        Keyrise
+      </a>
+      <nav aria-label="Розділи">
+        <a href="#structure">Як влаштовано</a>
+        <a href="#assistants">Асистенти</a>
+        <a href="#widgets">Віджети</a>
+        <a href="#faq">Питання</a>
+      </nav>
+      <details class="lang">
+        <summary aria-label="Мова">Українська</summary>
+        <ul>
+          <li><a href="#" lang="uk" aria-current="true">Українська</a></li>
+          <li><a href="#" lang="en">English</a></li>
+          <li><a href="#" lang="de">Deutsch</a></li>
+          <li><a href="#" lang="fr">Français</a></li>
+          <li><a href="#" lang="es">Español</a></li>
+          <li><a href="#" lang="it">Italiano</a></li>
+          <li><a href="#" lang="pt">Português</a></li>
+          <li><a href="#" lang="pl">Polski</a></li>
+          <li><a href="#" lang="nl">Nederlands</a></li>
+        </ul>
+      </details>
+    </div>
+  </header>
+
+  <div class="wrap hero-a__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">OKR для життя</p>
+      <h1>Плануйте життя, як квартал на роботі</h1>
+      <p class="lead">Keyrise розкладає річну ціль на квартальні Objectives і вимірювані Key Results. Кожен чекін рухає графік, і ви бачите, чи встигаєте за планом.</p>
+      <div class="status">
+        <span class="status__pill">Скоро в App Store</span>
+        <span class="status__note">Зараз триває закрите тестування. Для iPhone.</span>
+      </div>
+      <a class="more" href="#structure">Як це влаштовано</a>
+    </div>
+
+    <figure class="burn">
+      <div class="burn__plot">
+      <svg class="draw" viewBox="0 0 640 480" role="img" aria-label="Графік «план і факт»: зараз 172 км, ціль 300 км, за планом на сьогодні 163 км.">
+        <path class="c-grid" d="M44 420H616M44 298.7H616M44 177.3H616M44 56H616"/>
+        <path class="c-fill" d="M44 420H75.8V395.7H113.9V376.3H152.0V347.2H190.2V330.2H228.3V301.1H266.4V276.8H304.6V247.7H336.4V225.9H361.8V211.3V420Z"/>
+        <path class="c-ideal" d="M44 420 616 56"/>
+        <path class="c-today" d="M361.8 56V420"/>
+        <path class="c-fact" d="M44 420H75.8V395.7H113.9V376.3H152.0V347.2H190.2V330.2H228.3V301.1H266.4V276.8H304.6V247.7H336.4V225.9H361.8V211.3"/>
+        <circle cx="616" cy="56" r="6" fill="none" stroke="var(--ink)" stroke-width="2"/>
+        <circle class="c-dot" cx="361.8" cy="211.3" r="11"/>
+      </svg>
+      <div class="burn__card">
+        <small>Пробігти 300 км за квартал</small>
+        <strong>172 з 300 км</strong>
+        <span class="badge ok">За планом</span>
+      </div>
+      <span class="burn__label target">Ціль: 300 км</span>
+      <span class="burn__label start">1 січ</span>
+      <span class="burn__label today">Сьогодні</span>
+      <span class="burn__label end">31 бер</span>
+      </div>
+      <div class="legend" aria-hidden="true">
+        <span class="plan"><i></i>План</span>
+        <span class="fact"><i></i>Факт</span>
+        <span class="today"><i></i>Сьогодні</span>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<main>
+
+<section class="section" id="structure">
+  <div class="wrap">
+    <div class="section__head">
+      <h2>Плануєте згори вниз. Рухаєтеся знизу вгору.</h2>
+      <p class="lead">Сфера життя тримає річні цілі. Ціль ділиться на квартальні Objectives, у кожного 2–4 Key Results. А рухає все це чекін: одне число з датою.</p>
+    </div>
+    <ol class="stairs">
+      <li class="step" style="--i:0">
+        <p class="eyebrow">Чекін</p>
+        <h3>+8 км, вівторок</h3>
+        <p>Дата, значення, коментар. Вносите ви або ваш AI-асистент.</p>
+      </li>
+      <li class="step" style="--i:1">
+        <p class="eyebrow">Key Result</p>
+        <h3>Пробігти 300 км</h3>
+        <p>Вимірюваний результат: старт, ціль і одиниця виміру.</p>
+      </li>
+      <li class="step" style="--i:2">
+        <p class="eyebrow">Квартальний Objective</p>
+        <h3>Вийти на 25 км на тиждень</h3>
+        <p>Що має змінитися за цей квартал. До нього 2–4 Key Results.</p>
+      </li>
+      <li class="step" style="--i:3">
+        <p class="eyebrow">Річна ціль</p>
+        <h3>Пробігти півмарафон до 1 жовтня</h3>
+        <p>Ціль із дедлайном у межах сфери. Сфери ви створюєте самі.</p>
+        <span class="chip" style="--c:var(--area-green)">Здоров’я</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section tight" id="burnup">
+  <div class="wrap">
+    <div class="section__head">
+      <h2>План і факт на одному графіку</h2>
+      <p class="lead">Лінія плану веде від старту до дедлайну. Ваші чекіни малюють факт. Відстань між ними і є статус.</p>
+    </div>
+    <ul class="statuses">
+      <li class="status-card">
+        <svg viewBox="0 0 240 120" aria-hidden="true">
+          <path class="c-grid" d="M8 108H232"/>
+          <path class="c-fill" d="M8 108H20.4V101.6H35.4V96.5H50.3V88.8H65.2V84.3H80.2V76.6H95.1V70.2H110V62.6H122.5V56.8H132.4V53V108Z"/>
+          <path class="c-ideal" d="M8 108 232 12"/>
+          <path class="c-today" d="M132.4 12V108"/>
+          <path class="c-fact" d="M8 108H20.4V101.6H35.4V96.5H50.3V88.8H65.2V84.3H80.2V76.6H95.1V70.2H110V62.6H122.5V56.8H132.4V53"/>
+          <circle class="c-dot" cx="132.4" cy="53" r="6" style="stroke-width:2"/>
+        </svg>
+        <span class="badge ok">За планом</span>
+        <p>Факт близько до плану або попереду.</p>
+      </li>
+      <li class="status-card">
+        <svg viewBox="0 0 240 120" aria-hidden="true">
+          <path class="c-grid" d="M8 108H232"/>
+          <path class="c-fill" d="M8 108H22.9V103.5H40.4V98.4H57.8V92H77.7V86.2H97.6V78.6H117.5V72.2H130V66.4H132.4V108H8Z"/>
+          <path class="c-ideal" d="M8 108 232 12"/>
+          <path class="c-today" d="M132.4 12V108"/>
+          <path class="c-fact" d="M8 108H22.9V103.5H40.4V98.4H57.8V92H77.7V86.2H97.6V78.6H117.5V72.2H130V66.4H132.4"/>
+          <circle class="c-dot" cx="132.4" cy="66.4" r="6" style="stroke-width:2"/>
+        </svg>
+        <span class="badge risk">Під ризиком</span>
+        <p>Є відставання, яке ще можна надолужити. Для накопичувальних KR і показників Keyrise показує потрібний темп.</p>
+      </li>
+      <li class="status-card">
+        <svg viewBox="0 0 240 120" aria-hidden="true">
+          <path class="c-grid" d="M8 108H232"/>
+          <path class="c-fill" d="M8 108H27.9V104.2H52.8V99.7H82.7V93.9H110V88.8H125V85H132.4V108H8Z"/>
+          <path class="c-ideal" d="M8 108 232 12"/>
+          <path class="c-today" d="M132.4 12V108"/>
+          <path class="c-fact" d="M8 108H27.9V104.2H52.8V99.7H82.7V93.9H110V88.8H125V85H132.4"/>
+          <circle class="c-dot" cx="132.4" cy="85" r="6" style="stroke-width:2"/>
+        </svg>
+        <span class="badge off">Відстає</span>
+        <p>Відставання велике. Час додати темпу або переглянути план.</p>
+      </li>
+    </ul>
+    <p class="note">Усе рахує сервер, тому застосунок, віджети й асистент бачать ті самі цифри.</p>
+  </div>
+</section>
+
+<section class="section tight" id="kinds">
+  <div class="wrap">
+    <div class="section__head">
+      <h2>П’ять типів Key Result</h2>
+      <p class="lead">Не все в житті накопичується. Щось треба виміряти, щось робити щотижня, а щось просто тримати в межах.</p>
+    </div>
+    <ul class="kinds">
+      <li class="kind">
+        <svg viewBox="0 0 56 40" aria-hidden="true"><path class="k-line" d="M4 34H14V26H24V18H34V10H44"/><circle class="k-dot" cx="46" cy="10" r="5"/></svg>
+        <h3>Накопичувальний</h3>
+        <p>Кожен чекін додає приріст.</p>
+        <p class="example">90 відео за квартал</p>
+      </li>
+      <li class="kind">
+        <svg viewBox="0 0 56 40" aria-hidden="true"><path class="k-rule" d="M4 33H52"/><path class="k-line" d="M5 8 19 15 32 21 44 27"/><circle class="k-dot" cx="46" cy="28" r="5"/></svg>
+        <h3>Показник</h3>
+        <p>Кожен чекін — замір.</p>
+        <p class="example">Вага: з 84 до 79 кг</p>
+      </li>
+      <li class="kind">
+        <svg viewBox="0 0 56 40" aria-hidden="true"><rect class="k-box on" x="2" y="15" width="9" height="9" rx="2.5"/><rect class="k-box on" x="13" y="15" width="9" height="9" rx="2.5"/><rect class="k-box" x="24" y="15" width="9" height="9" rx="2.5"/><rect class="k-box on" x="35" y="15" width="9" height="9" rx="2.5"/><circle class="k-dot" cx="50.5" cy="19.5" r="4.5"/></svg>
+        <h3>Звичка</h3>
+        <p>Тиждень зараховується, коли виконано норму на тиждень.</p>
+        <p class="example">Тренування тричі на тиждень</p>
+      </li>
+      <li class="kind">
+        <svg viewBox="0 0 56 40" aria-hidden="true"><path class="k-rule" d="M4 28H52"/><path class="k-line" d="M4 16C11 8 18 20 26 13S40 9 45 14"/><circle class="k-dot" cx="47" cy="15" r="5"/></svg>
+        <h3>Тримати не нижче</h3>
+        <p>День зараховується, коли замір не нижче межі.</p>
+        <p class="example">Сон не менше 7 годин</p>
+      </li>
+      <li class="kind">
+        <svg viewBox="0 0 56 40" aria-hidden="true"><path class="k-rule" d="M4 12H52"/><path class="k-line" d="M4 26C11 19 18 32 26 25S40 21 45 26"/><circle class="k-dot" cx="47" cy="27" r="5"/></svg>
+        <h3>Тримати не вище</h3>
+        <p>День зараховується, коли замір не вище межі.</p>
+        <p class="example">Екранний час не більше 2 годин</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section tight" id="rhythm">
+  <div class="wrap rhythm">
+    <div class="rhythm__phone">
+      <div class="phone" role="img" aria-label="Вкладка «Квартал» у застосунку Keyrise">
+        <div class="phone__screen" aria-hidden="true">
+          <div class="phone__head"><b>Квартал</b><span>Минуло 54&nbsp;% кварталу</span></div>
+          <div class="app-card">
+            <div class="app-row big"><b>58&nbsp;%</b><span class="badge ok" style="flex:none">За планом</span></div>
+            <span class="bar tall ok" style="--p:58;--e:54"></span>
+            <span class="app-caption">За планом на сьогодні — 54&nbsp;%</span>
+            <div class="app-counts">
+              <div><b style="color:var(--ok)">6</b><span>За планом</span></div>
+              <div><b style="color:var(--risk)">2</b><span>Під ризиком</span></div>
+              <div><b style="color:var(--off)">1</b><span>Відстає</span></div>
+            </div>
+          </div>
+          <div class="app-card">
+            <b>Сфери</b>
+            <div class="app-area">
+              <div class="app-row"><i class="app-mark" style="--c:var(--area-green)"></i><span>Здоров’я</span><em>64&nbsp;%</em></div>
+              <span class="bar ok" style="--p:64;--e:54"></span>
+              <div class="app-objective">Вийти на 25 км на тиждень <span class="badge ok">За планом</span></div>
+            </div>
+            <div class="app-area">
+              <div class="app-row"><i class="app-mark" style="--c:var(--area-blue)"></i><span>Робота</span><em>57&nbsp;%</em></div>
+              <span class="bar ok" style="--p:57;--e:54"></span>
+            </div>
+            <div class="app-area">
+              <div class="app-row"><i class="app-mark" style="--c:var(--area-purple)"></i><span>Навчання</span><em>38&nbsp;%</em></div>
+              <span class="bar risk" style="--p:38;--e:54"></span>
+            </div>
+          </div>
+          <div class="app-card">
+            <b>Потребує уваги</b>
+            <div class="app-area">
+              <div class="app-objective">Прочитати 6 книжок <span class="badge risk">Під ризиком</span></div>
+              <span class="bar risk" style="--p:33;--e:54"></span>
+              <span class="app-caption">2 з 6 книжок · давно без чекінів</span>
+            </div>
+          </div>
+          <div class="app-tabs"><span class="on">Квартал</span><span>Цілі</span><span>OKR</span><span>Стрічка</span><span>Профіль</span></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="section__head">
+        <h2>Квартал задає ритм</h2>
+        <p class="lead">Як OKR-зустріч на роботі, тільки про ваше життя і без зустрічі.</p>
+      </div>
+      <ol class="moments">
+        <li><h3>Щодня</h3><p>Вкладка «Квартал» показує загальний прогрес, план на сьогодні й кожну сферу.</p></li>
+        <li><h3>Щотижня</h3><p>Keyrise сам піднімає нагору Key Results, що відстають або давно без чекінів.</p></li>
+        <li><h3>Наприкінці кварталу</h3><p>Закриваєте квартал із підсумковою оцінкою, а незавершені KR переносите в наступний.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="section band" id="assistants">
+  <div class="wrap band__grid">
+    <div>
+      <div class="section__head">
+        <h2>Облік можна доручити AI-асистентові</h2>
+        <p class="lead">Keyrise — це ще й MCP-сервер. Підключіть Claude, ChatGPT або іншого асистента, що вміє працювати з MCP, і він бачитиме ваші цілі й квартал.</p>
+      </div>
+      <ul class="points">
+        <li><h3>Логує прогрес</h3><p>Скажіть, що пробігли 8 км, і асистент запише чекін у потрібний Key Result.</p></li>
+        <li><h3>Робить тижневий огляд</h3><p>Читає квартал і розповідає, що йде за планом, а що відстає.</p></li>
+        <li><h3>Пропонує план</h3><p>Допомагає розбити річну ціль на квартали й Key Results. План лишається чернеткою, доки ви не затвердите його в застосунку або не попросите про це асистента.</p></li>
+        <li><h3>Веде цілі</h3><p>На ваше прохання створює й змінює сфери, цілі, Objectives і Key Results.</p></li>
+      </ul>
+      <p class="guard">Асистент не бачить вашого email, імені й пароля. Усе, що він зробив, записано в журналі дій, а підключення можна розірвати будь-коли.</p>
+    </div>
+    <div class="chat" aria-hidden="true">
+      <div class="chat__window">
+        <p class="bubble me">Сьогодні пробіг 8 км.</p>
+        <span class="tool"><b>Gym</b> Записав приріст</span>
+        <p class="bubble it">Записав +8 км у «Пробігти 300 км». Разом 180 з 300 км, ви за планом.</p>
+      </div>
+      <div class="proposal"><span>Агент запропонував план. Він чекає вашої відповіді.</span><b>Переглянути</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="widgets">
+  <div class="wrap">
+    <div class="section__head">
+      <h2>Цілі перед очима</h2>
+      <p class="lead">Три віджети для домашнього екрана й екрана блокування. На домашньому екрані «+1» вноситься одним дотиком, не відкриваючи застосунок.</p>
+    </div>
+    <ul class="widgets">
+      <li class="widget-col">
+        <div class="widget small" aria-hidden="true">
+          <div class="ring" style="--p:58">
+            <svg viewBox="0 0 100 100"><circle class="t" cx="50" cy="50" r="40"/><circle class="p" cx="50" cy="50" r="40"/></svg>
+            <b>58&nbsp;%</b>
+          </div>
+          <div class="dots"><span class="ok">6</span><span class="risk">2</span><span class="off">1</span></div>
+        </div>
+        <h3>Квартал</h3>
+        <p>Кільце кварталу проти плану й Key Results за статусами.</p>
+      </li>
+      <li class="widget-col">
+        <div class="widget medium" aria-hidden="true">
+          <div class="w-kr">
+            <div><h4>Бігати тричі на тиждень</h4><span class="badge ok" style="margin-top:6px">За планом</span></div>
+            <svg viewBox="0 0 112 60"><path class="c-fill" d="M4 54H12V49.2H20V44.4H28V39.6H44V34.8H52V30H60V25.2H68V20.4H72V54H4Z"/><path class="c-ideal" d="M4 54 108 6"/><path class="c-fact" d="M4 54H12V49.2H20V44.4H28V39.6H44V34.8H52V30H60V25.2H68V20.4H72" style="stroke-width:2"/></svg>
+            <div><strong>7 з 10 тижнів</strong><br><small>2 з 3 цього тижня</small></div>
+            <div class="w-kr__side"><span class="plus">+1</span></div>
+          </div>
+        </div>
+        <h3>Key Result</h3>
+        <p>Один KR на ваш вибір: значення, статус, цей тиждень. Для накопичувальних KR і звичок — кнопка «+1».</p>
+      </li>
+      <li class="widget-col">
+        <div class="widget medium" aria-hidden="true">
+          <div class="w-list">
+            <b>Потребує уваги</b>
+            <div><b>Прочитати 6 книжок</b><small>2 з 6 книжок · давно без чекінів</small></div>
+            <div><b>Відкласти 60&nbsp;000 грн</b><small>21&nbsp;000 з 60&nbsp;000 грн · під ризиком</small></div>
+            <small>Ще 1</small>
+          </div>
+        </div>
+        <h3>Потребує уваги</h3>
+        <p>Key Results, що відстають, під ризиком або давно без чекінів.</p>
+      </li>
+    </ul>
+    <p class="note">Віджети працюють на iOS 17 і новіших.</p>
+  </div>
+</section>
+
+<section class="section tight" id="trust">
+  <div class="wrap">
+    <div class="section__head"><h2>Ваші цілі — тільки ваші</h2></div>
+    <ul class="facts">
+      <li><h3>Без реклами й аналітики</h3><p>У застосунку немає рекламних і аналітичних SDK. На цьому сайті теж немає ні cookies, ні лічильників.</p></li>
+      <li><h3>Сервер у ЄС</h3><p>Дані зберігаються на сервері в Європейському Союзі.</p></li>
+      <li><h3>Видалення одразу</h3><p>Видаляєте акаунт у застосунку, і дані зникають із сервера одразу, а з резервних копій щонайбільше за 16 днів.</p></li>
+      <li><h3>Працює без мережі</h3><p>Застосунок показує збережене, а нові чекіни ставить у чергу й надсилає, щойно з’явиться зв’язок.</p></li>
+      <li><h3>Дев’ять мов</h3><p>Українська, англійська, німецька, французька, іспанська, італійська, португальська, польська й нідерландська.</p></li>
+      <li class="facts__more"><a href="../uk/privacy/">Політика конфіденційності</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section tight" id="faq">
+  <div class="wrap faq">
+    <h2>Питання</h2>
+    <div>
+      <details open><summary>Коли Keyrise з’явиться в App Store?</summary><p>Зараз застосунок у закритому тестуванні. Дату релізу ми ще не називаємо.</p></details>
+      <details><summary>Чи можна вже зареєструватися?</summary><p>Поки ні. Реєстрація закрита, а акаунти ми відкриваємо вручну для учасників тестування.</p></details>
+      <details><summary>Чи треба знати, що таке OKR?</summary><p>Ні. Objective — це те, чого ви хочете досягти за квартал. Key Results — 2–4 числа, за якими видно, що ви цього досягли. Решту Keyrise рахує сам.</p></details>
+      <details><summary>Чи обов’язково підключати AI-асистента?</summary><p>Ні. Чекіни можна вносити вручну в застосунку, а для накопичувальних KR і звичок — ще й кнопкою «+1» на віджеті Key Result на домашньому екрані.</p></details>
+      <details><summary>Які асистенти підходять?</summary><p>Ті, що вміють підключати MCP-сервери: Claude, ChatGPT та інші. Для Claude Code і власних скриптів є ключі доступу.</p></details>
+      <details><summary>На яких пристроях працює Keyrise?</summary><p>На iPhone з iOS 16.4 або новішою. Віджетам потрібна iOS 17. Версії для Android і вебу зараз немає.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section closing paper">
+  <div class="wrap">
+    <svg viewBox="0 0 1024 1024" aria-hidden="true" class="mark">
+          <rect width="1024" height="1024" fill="url(#mark)"/>
+          <path d="M235 770 800 255" fill="none" stroke="#C9D4FF" stroke-width="26" stroke-dasharray="52 56"/>
+          <path d="M220 800H360V640H500V470H640V300H790" fill="none" stroke="#fff" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="790" cy="300" r="52" fill="#FFBE4A"/>
+        </svg>
+    <h2>Скоро в App Store</h2>
+    <p class="lead">Keyrise зараз у закритому тестуванні. Коли застосунок з’явиться в App Store, кнопка буде тут.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__row">
+      <a class="brand" href="#"><svg viewBox="0 0 1024 1024" aria-hidden="true">
+          <rect width="1024" height="1024" fill="url(#mark)"/>
+          <path d="M235 770 800 255" fill="none" stroke="#C9D4FF" stroke-width="26" stroke-dasharray="52 56"/>
+          <path d="M220 800H360V640H500V470H640V300H790" fill="none" stroke="#fff" stroke-width="60" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="790" cy="300" r="52" fill="#FFBE4A"/>
+        </svg>
+        Keyrise</a>
+      <span>Цілі життя за OKR.</span>
+    </div>
+    <div class="foot__row">
+      <a href="../uk/support/">Підтримка</a>
+      <a href="../uk/privacy/">Політика конфіденційності</a>
+      <a href="../uk/terms/">Умови користування</a>
+      <a href="mailto:keyrise.app@gmail.com">keyrise.app@gmail.com</a>
+    </div>
+    <nav class="foot__langs" aria-label="Мова"><a href="#" lang="uk" aria-current="true">Українська</a><a href="#" lang="en">English</a><a href="#" lang="de">Deutsch</a><a href="#" lang="fr">Français</a><a href="#" lang="es">Español</a><a href="#" lang="it">Italiano</a><a href="#" lang="pt">Português</a><a href="#" lang="pl">Polski</a><a href="#" lang="nl">Nederlands</a></nav>
+    <small>Apple, iPhone і App Store — торговельні марки Apple Inc.</small>
+  </div>
+</footer>
+
+</body>
+</html>

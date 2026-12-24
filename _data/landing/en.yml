@@ -1,0 +1,248 @@
+# The landing page's words, in English. Written from uk.yml, key for key
+# (tools/check_landing.rb says which are missing); the Ukrainian text prevails.
+#
+# The words for things are the app's own (keyrise: keyrise-mobile-app/src/libs/
+# localization/en.ts and GLOSSARY.md). Objective, Key Result, KR, OKR and MCP are
+# never translated.
+
+meta:
+  title: Keyrise — OKRs for your life
+  description: >-
+    Keyrise breaks annual goals into quarterly Objectives and measurable Key Results.
+    You or your AI assistants log the check-ins, and a chart shows the plan against
+    what is done. An app for iPhone.
+
+nav:
+  structure: How it works
+  assistants: Assistants
+  widgets: Widgets
+  faq: Questions
+  language: Language
+
+hero:
+  eyebrow: OKRs for your life
+  title: Plan your life like a quarter at work
+  lead: >-
+    Keyrise breaks an annual goal into quarterly Objectives and measurable Key Results.
+    Every check-in moves the chart, so you can see whether you are keeping up with the plan.
+  status: Coming soon to the App Store
+  status_note: In closed testing now. For iPhone.
+  more: How it works
+  # The chart beside the headline: one Key Result of the example below, on day 50 of 90.
+  chart:
+    key_result: Run 300 km this quarter
+    amount: 172 of 300 km
+    health: On track
+    plan: Plan
+    fact: Actual
+    today: Today
+    target: "Target: 300 km"
+    start: 1 Jan
+    end: 31 Mar
+    describe: "Plan and actual chart: now 172 km, target 300 km, 163 km expected by today."
+
+# One example runs through the page: a half marathon, planned from the area down.
+structure:
+  title: You plan from the top down. You move from the bottom up.
+  lead: >-
+    An area of life holds annual goals. A goal is split into quarterly Objectives,
+    each with 2–4 Key Results. And what moves it all is a check-in: one number with a date.
+  steps:
+    - label: Check-in
+      title: +8 km, Tuesday
+      text: A date, a value, a comment. Logged by you or by your AI assistant.
+    - label: Key Result
+      title: Run 300 km
+      text: "A result you can measure: a start, a target and a unit."
+    - label: Quarterly Objective
+      title: Get to 25 km a week
+      text: What has to change this quarter. It has 2–4 Key Results.
+    - label: Annual goal
+      title: Run a half marathon by 1 October
+      text: A goal with a deadline, inside an area. The areas are yours to make.
+  area: Health
+
+burnup:
+  title: The plan and the actual, on one chart
+  lead: >-
+    The plan's line runs from the start to the deadline. Your check-ins draw the actual.
+    The gap between them is the status.
+  statuses:
+    on_track:
+      name: On track
+      text: You are close to the plan or ahead of it.
+    at_risk:
+      name: At risk
+      text: >-
+        You are behind, but can still catch up.
+        For cumulative and gauge KRs, Keyrise shows the pace that takes.
+    off_track:
+      name: Off track
+      text: You are far behind. Time to pick up the pace or to change the plan.
+  note: The server does all the arithmetic, so the app, the widgets and your assistant see the same numbers.
+
+kinds:
+  title: Five types of Key Result
+  lead: >-
+    Not everything in life adds up. Some things are measured, some are done every week,
+    and some just have to stay within a limit.
+  items:
+    cumulative:
+      name: Cumulative
+      text: Each check-in adds an increment.
+      example: 90 videos this quarter
+    gauge:
+      name: Gauge
+      text: Each check-in is a reading.
+      example: "Weight: from 84 to 79 kg"
+    habit:
+      name: Habit
+      text: A week counts when its weekly target is met.
+      example: Train three times a week
+    keep_above:
+      name: Keep at or above
+      text: A day counts when the reading is at or above the threshold.
+      example: At least 7 hours of sleep
+    keep_below:
+      name: Keep at or below
+      text: A day counts when the reading is at or below the threshold.
+      example: No more than 2 hours of screen time
+
+rhythm:
+  title: The quarter sets the rhythm
+  lead: Like the OKR meeting at work, only about your life and without the meeting.
+  items:
+    - title: Every day
+      text: The Quarter tab shows the overall progress, where the plan is today, and every area.
+    - title: Every week
+      text: Keyrise brings up the Key Results that are behind or have had no check-ins for a while.
+    - title: At the end of the quarter
+      text: You close the quarter with a final score and carry the unfinished KRs over to the next one.
+  # The phone beside it: the app's Quarter tab, in the app's own words.
+  phone:
+    title: Quarter
+    elapsed: 54% of the quarter has passed
+    expected: "Planned by today: 54%"
+    areas: Areas
+    attention: Needs attention
+    area_names: [Health, Work, Learning]
+    objective: Get to 25 km a week
+    attention_kr: Read 6 books
+    attention_amount: 2 of 6 books · no check-ins for a while
+    tabs: [Quarter, Goals, OKR, Feed, Profile]
+
+assistants:
+  title: Leave the bookkeeping to your AI assistant
+  lead: >-
+    Keyrise is an MCP server too. Connect Claude, ChatGPT or another assistant
+    that works with MCP, and it can see your goals and your quarter.
+  points:
+    - title: Logs progress
+      text: Say you ran 8 km, and the assistant logs the check-in to the right Key Result.
+    - title: Runs the weekly review
+      text: It reads the quarter and tells you what is on track and what is behind.
+    - title: Proposes a plan
+      text: >-
+        It helps split an annual goal into quarters and Key Results.
+        The plan stays a draft until you approve it in the app or ask the assistant to.
+    - title: Keeps your goals
+      text: When you ask, it creates and changes areas, goals, Objectives and Key Results.
+  guard: >-
+    The assistant never sees your email, name or password. Everything it did
+    is in the activity log, and you can disconnect it at any time.
+  chat:
+    user: I ran 8 km today.
+    tool: Logged progress
+    assistant: Logged +8 km to “Run 300 km”. That makes 180 of 300 km, and you are on track.
+    agent: Gym
+  proposal:
+    text: An agent has proposed a plan. It is waiting for your answer.
+    action: Review
+
+widgets:
+  title: Your goals in plain sight
+  lead: >-
+    Three widgets for the Home Screen and the Lock Screen.
+    On the Home Screen, a “+1” takes one tap, without opening the app.
+  items:
+    quarter:
+      name: Quarter
+      text: The quarter's ring against the plan, and the Key Results by status.
+    key_result:
+      name: Key Result
+      text: >-
+        One KR of your choice: its value, its status and this week.
+        Cumulative KRs and habits get a “+1” button.
+    attention:
+      name: Needs attention
+      text: The Key Results that are off track, at risk or have had no check-ins for a while.
+  note: The widgets need iOS 17 or later.
+  # Inside the drawn widgets: the words the widgets themselves say
+  # (keyrise: keyrise-mobile-app/ios/Shared/WordTables.swift).
+  sample:
+    key_result: Run three times a week
+    amount: 7 of 10 weeks
+    this_week: 2 of 3 this week
+    attention:
+      - title: Read 6 books
+        amount: 2 of 6 books · no check-ins for a while
+      - title: Save 1,500 dollars
+        amount: 520 of 1,500 dollars · at risk
+    more: 1 more
+
+trust:
+  title: Your goals are yours alone
+  items:
+    - title: No ads, no analytics
+      text: >-
+        The app has no advertising or analytics SDKs.
+        Neither does this site: no cookies and no counters.
+    - title: A server in the EU
+      text: Your data is kept on a server in the European Union.
+    - title: Deleted at once
+      text: >-
+        Delete your account in the app, and the data is gone from the server at once
+        and from the backups within 16 days at the latest.
+    - title: Works offline
+      text: >-
+        The app shows what it has kept, queues new check-ins
+        and sends them once there is a connection.
+    - title: Nine languages
+      text: >-
+        Ukrainian, English, German, French, Spanish, Italian,
+        Portuguese, Polish and Dutch.
+  link: Privacy Policy
+
+faq:
+  title: Questions
+  items:
+    - q: When will Keyrise be on the App Store?
+      a: The app is in closed testing now. We are not naming a release date yet.
+    - q: Can I sign up already?
+      a: Not yet. Sign-up is closed, and we open accounts by hand for the people testing the app.
+    - q: Do I need to know what OKRs are?
+      a: >-
+        No. An Objective is what you want to achieve in a quarter.
+        Key Results are 2–4 numbers that show you have achieved it.
+        Keyrise works out the rest.
+    - q: Do I have to connect an AI assistant?
+      a: >-
+        No. You can log check-ins by hand in the app and, for cumulative KRs and habits,
+        with the “+1” button on the Key Result widget on the Home Screen.
+    - q: Which assistants work with it?
+      a: >-
+        Those that can connect MCP servers: Claude, ChatGPT and others.
+        For Claude Code and your own scripts there are access keys.
+    - q: Which devices does Keyrise run on?
+      a: iPhone with iOS 16.4 or later. The widgets need iOS 17. There is no Android or web version for now.
+
+closing:
+  title: Coming soon to the App Store
+  text: Keyrise is in closed testing now. When the app is on the App Store, the button will be here.
+
+footer:
+  tagline: Life goals with OKRs.
+  support: Support
+  privacy: Privacy Policy
+  terms: Terms of Use
+  trademarks: Apple, iPhone and App Store are trademarks of Apple Inc.
